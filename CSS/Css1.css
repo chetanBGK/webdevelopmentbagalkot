@@ -1,0 +1,29 @@
+
+
+h3{
+    color: rgb(145, 86, 86);
+        
+}
+
+#second{
+    color: green;
+}
+
+.third{
+    color: blue;
+    text-align: left;
+}   
+
+*{
+   background-color: antiquewhite;
+   width: auto;
+}
+
+/* sudo selector */
+h3:hover{
+    color: red;
+    background-color: turquoise;
+    cursor: pointer;
+    text-align: center;
+}
+
